@@ -1,7 +1,5 @@
 #include "forum_backend.h"
 
-// #include "logos_sdk.h"
-
 int ForumBackend::add(int a, int b)
 {
     int result = a + b;
